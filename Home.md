@@ -23,4 +23,8 @@ The project uses the Reddit API to get subreddits and stores them on AWS S3 in J
 ## Udacity requeirements
 * [Data Justifications](https://github.com/dsavg/capstone-data-engineering-project/wiki/Data-Justifications)
 
+## Resources
+* https://towardsdatascience.com/run-airflow-docker-1b83a57616fb
+* https://www.startdataengineering.com/post/how-to-submit-spark-jobs-to-emr-cluster-from-airflow/
+* https://towardsdatascience.com/how-to-use-the-reddit-api-in-python-5e05ddfd1e5c
 

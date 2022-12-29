@@ -23,3 +23,34 @@ A star schema is used for this project to denormalize subreddit data into a fact
 
 ### 3. How often the data should be updated?  
 The DAGs are scheduled to run on a daily basis. In case one updates the data manually, by triggering a backfill for a given date, the original data will be overwritten. Note that in case the reddit_get_api_data DAG gets updated, the new data might differ from the original, since they represent a snapshot of the most popular subreddits at the time of the request. 
+
+### 4. Provide evidence that the ETL has processed the result in the final data model.
+* https://github.com/dsavg/capstone-data-engineering-project/blob/master/scripts/data-model-explained.ipynb
+* https://github.com/dsavg/capstone-data-engineering-project/wiki/DAG:-reddit_dwr#task-execution-output-logs
+
+### 5. Show that your project uses at least one million lines of data.
+```
+>> Table Name
+reddit.reddit_logs
+>> Row Count
++----+---------+
+|    |   count |
+|----+---------|
+|  0 |  307851 |
++----+---------+
+```
+source: https://github.com/dsavg/capstone-data-engineering-project/blob/master/scripts/data-model-explained.ipynb
+
+### 6. Add at least one more data source.
+```
+>> Table Name
+reddit.reddit_logs
+```
+![s3_json](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/s3_json.png)
+
+```
+>> Table Name
+reddit.dwr_dates
+```
+![s3_dwr_dates](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/s3_dwr_dates.png)
+

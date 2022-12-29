@@ -6,6 +6,7 @@ The project uses the Reddit API to get subreddits and stores them on AWS S3 in J
 
 ## DAGs
 [DAG: reddit_get_api_data](https://github.com/dsavg/capstone-data-engineering-project/wiki/DAG:-reddit_get_api_data)
+[DAG: reddit_processing](https://github.com/dsavg/capstone-data-engineering-project/wiki/DAG:-reddit_processing)
 
 
 

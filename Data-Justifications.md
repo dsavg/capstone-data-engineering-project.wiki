@@ -21,5 +21,5 @@ The Redshift Cluster can be configured to handle 100+ users with concurrent quer
 ### 2. Why do you use star schema? Does it have any advantage compared to other schemas?
 A star schema is used for this project to denormalize subreddit data into a fact and dimensions tables.
 
-### How often the data should be updated?  
+### 3. How often the data should be updated?  
 The DAGs are scheduled to run on a daily basis. In case one updates the data manually, by triggering a backfill for a given date, the original data will be overwritten. Note that in case the reddit_get_api_data DAG gets updated, the new data might differ from the original, since they represent a snapshot of the most popular subreddits at the time of the request. 

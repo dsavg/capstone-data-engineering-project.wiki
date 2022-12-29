@@ -4,8 +4,8 @@
 
 [StageToRedshiftOperator](https://github.com/dsavg/capstone-data-engineering-project/blob/master/plugins/operators/stage_redshift.py): Operator to load parquet from S3 to Redshift. 
 
-[RedshiftOperator](https://github.com/dsavg/capstone-data-engineering-project/blob/master/plugins/operators/redshift_op.py): 
+[RedshiftOperator](https://github.com/dsavg/capstone-data-engineering-project/blob/master/plugins/operators/redshift_op.py): is the [PostgresOperator](https://airflow.apache.org/docs/apache-airflow-providers-postgres/stable/operators/postgres_operator_howto_guide.html) modified to turn the `sql` and `params` fields to templated fields. 
 
-[PostgresOperator](https://airflow.apache.org/docs/apache-airflow-providers-postgres/stable/operators/postgres_operator_howto_guide.html) modified operator to turn the `sql` and `params` fields to templated fields. 
+[RedshiftTableCheck](https://github.com/dsavg/capstone-data-engineering-project/blob/master/plugins/operators/redshift_table_partition_check.py): Operator to check if the date partition exists in a given table in Redshift.
  
 [DataQualityOperator](https://github.com/dsavg/capstone-data-engineering-project/blob/master/plugins/operators/data_quality.py): Operator to check if the data output is as expected. 

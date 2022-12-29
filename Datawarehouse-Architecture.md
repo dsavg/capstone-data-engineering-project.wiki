@@ -1,1 +1,1 @@
-TO DO
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/datawarehouse_architecture.png)

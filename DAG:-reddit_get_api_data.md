@@ -1,4 +1,3 @@
-# DAG: reddit_get_api_data
 ## Overview
 The DAG gets data from the Reddit API in a JSON format and stores them in AWS S3. In more detail, the main operator reads the subreddit names and types from [subreddits_vars.py](https://github.com/dsavg/capstone-data-engineering-project/blob/master/plugins/helpers/subreddits_vars.py) and performs serial requests to the API with limit 100, using the [SubredditAPI](https://github.com/dsavg/capstone-data-engineering-project/blob/master/plugins/helpers/request_reddit_data.py) custom class. When all requests are complete, the data gets written to the `reddit-project-data` S3 bucket in the `raw-json-logs` folder.
 

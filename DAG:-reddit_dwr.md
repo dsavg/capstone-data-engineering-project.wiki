@@ -42,27 +42,27 @@ The DAG creates the following tables
 ## Task Execution Output Logs
 > `creator_snapshot_table_quality_checks`
 
-![]()
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/creator_snapshot_table_quality_checks_output.png)
 
 > `creator_dimension_table_quality_checks`
 
-![]()
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/creator_dimension_table_quality_checks_output.png)
 
 > `posts_snapshot_table_quality_checks`
 
-![]()
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/posts_snapshot_table_quality_checks_output.png)
 
 > `posts_dimension_table_quality_checks `
 
-![]()
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/posts_dimension_table_quality_checks_output.png)
 
 > `subreddits_snapshot_table_quality_checks`
 
-![]()
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/subreddits_snapshot_table_quality_checks_output.png)
 
 > `subreddit_dimension_table_quality_checks`
 
-![]()
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/subreddit_dimension_table_quality_checks_output.png)
 
 > `fact_table_quality_checks`
 

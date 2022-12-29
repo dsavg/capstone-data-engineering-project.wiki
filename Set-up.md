@@ -47,10 +47,10 @@ docker-compose up
 8. When the docker container is up and running, you will need to create the following connections and variables in the Airflow environment.  
     
     **Variables**
-    ![img1](imgs/airflow_variables.png)
+    ![img1](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/airflow_variables.png)
 
     **Connections**
-    ![img2](imgs/airflow_connections.png)
+    ![img2](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/airflow_connections.png)
     * Connection Id = **aws_credentials**   
     Connection Type = Amazon Web Services   
     Login = {{`Access key ID`}}   
@@ -63,7 +63,7 @@ docker-compose up
     Extra = {"region_name": "us-west-2"}
     
     * Redshift connection
-    ![img3](imgs/redshift_cluster_connection.png)
+    ![img3](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/redshift_cluster_connection.png)
 
 9. When done with this project, you can go ahead and stop and delete all running containers
 ```

@@ -62,9 +62,13 @@ docker-compose up
     Passwork = {{`Secret access key`}}  
     Extra = {"region_name": "us-west-2"}
     
-    * Redshift connection
-    ![img3](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/redshift_cluster_connection.png)
-
+    * Connection Id = **redshift**   
+    Connection Type = Postgres   
+    Host: redshift-cluster-1.****.us-west-2.redshift.amazonaws.com
+    Schema: dev
+    Login: {{`Redshift User Name`}}
+    Password: {{`Redshift User Password`}}
+    Port: 5439
 9. When done with this project, you can go ahead and stop and delete all running containers
 ```
 docker-compose down --volumes --rmi all

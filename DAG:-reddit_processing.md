@@ -1,4 +1,3 @@
-# DAG: reddit_processing
 ## Overview
 The DAG reads Reddit JSON logs from AWS S3, denormalizes all wanted fields using PySpark on an AWS EMR cluster, and stores them back in S3 in a parquet format. The final data gets stored in the `reddit-project-data` S3 bucket under the `reddit-data` folder.
 

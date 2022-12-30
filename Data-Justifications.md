@@ -46,7 +46,7 @@ source: https://github.com/dsavg/capstone-data-engineering-project/blob/master/s
 >> Table Name
 reddit.reddit_logs
 ```
-![s3_json](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/s3_json.png)
+![s3_json](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/s3_raw_logs.png)
 ![s3_parquet](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/s3_parquet.png)
 
 ```

@@ -33,11 +33,11 @@ The DAGs are scheduled to run on a daily basis. In case one updates the data man
 >> Table Name
 reddit.reddit_logs
 >> Row Count
-+----+---------+
-|    |   count |
-|----+---------|
-|  0 |  307851 |
-+----+---------+
++----+------------+
+|    |      count |
+|----+------------|
+|  0 | 1.0134e+06 |
++----+------------+
 ```
 source: https://github.com/dsavg/capstone-data-engineering-project/blob/master/scripts/data-model-explained.ipynb
 

@@ -29,6 +29,10 @@ https://github.com/dsavg/capstone-data-engineering-project/tree/master/dags/redd
 ## Dependencies
 The DAG is dependent on the existence of the `reddit.reddit_logs` and `reddit.dwr_dates`
 
+> `reddit_data_sensor`
+
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/reddit_data_sensor_output.png)
+
 ## Output Data
 The DAG creates the following tables 
 * `reddit.creators_d`
@@ -66,4 +70,4 @@ The DAG creates the following tables
 
 > `fact_table_quality_checks`
 
-![]()
+![img](https://github.com/dsavg/capstone-data-engineering-project/blob/master/imgs/fact_table_quality_checks_output.png)

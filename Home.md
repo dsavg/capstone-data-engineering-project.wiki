@@ -18,7 +18,7 @@ The project uses the Reddit API to get subreddits and stores them on AWS S3 in J
 
 ## Data Model explained
 * [Data Warehouse](https://github.com/dsavg/capstone-data-engineering-project/wiki/Datawarehouse-Architecture)
-* [Data Model](https://github.com/dsavg/capstone-data-engineering-project/blob/master/scripts/data-model-explained.ipynb)
+* [Data Model](https://github.com/dsavg/capstone-data-engineering-project/wiki/Data-Model)
 
 ## Udacity requeirements
 * [Data Justifications](https://github.com/dsavg/capstone-data-engineering-project/wiki/Data-Justifications)

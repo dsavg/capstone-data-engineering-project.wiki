@@ -1,4 +1,5 @@
 # Data Model
+https://github.com/dsavg/capstone-data-engineering-project/blob/master/scripts/data-model-explained.ipynb
 
 ## 1. Data source
 Using the Reddit API to fetch new and trending subreddits, by name. 
